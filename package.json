@@ -1,0 +1,62 @@
+{
+  "name": "resonate",
+  "description": "Deterministic portfolio showcase of structured identity, synthetic memory, inspectable text transformation, and corrective retry behavior.",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "dev:demo": "next dev",
+    "build": "next build",
+    "build:demo": "next build",
+    "start": "next start",
+    "export:showcase": "node scripts/export-showcase.mjs",
+    "lint": "eslint .",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "@radix-ui/react-slot": "^1.2.4",
+    "@swc/helpers": "^0.5.21",
+    "@tailwindcss/postcss": "^4.1.17",
+    "@tailwindcss/typography": "^0.5.19",
+    "@types/react-syntax-highlighter": "^15.5.13",
+    "autoprefixer": "^10.4.22",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "framer-motion": "^11.0.8",
+    "gray-matter": "^4.0.3",
+    "lucide-react": "^0.555.0",
+    "next": "^16.0.7",
+    "next-intl": "^4.5.8",
+    "postcss": "^8.5.19",
+    "react": "^19.2.1",
+    "react-confetti": "^6.4.0",
+    "react-dom": "^19.2.1",
+    "react-markdown": "^10.1.0",
+    "react-syntax-highlighter": "^16.1.0",
+    "recharts": "^3.5.1",
+    "swr": "^2.3.7",
+    "tailwind-merge": "^3.4.0",
+    "tailwindcss": "^4.1.17",
+    "zod": "^4.1.13"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "^10.4.1",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.0",
+    "@supabase/supabase-js": "^2.86.0",
+    "@types/node": "^22.14.0",
+    "@types/react": "19.2.7",
+    "@vitejs/plugin-react": "^5.0.0",
+    "eslint": "^9.39.1",
+    "eslint-config-next": "^16.0.8",
+    "jsdom": "^27.2.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0",
+    "vitest": "^4.0.15"
+  },
+  "overrides": {
+    "picomatch": "^4.0.5",
+    "postcss": "^8.5.19"
+  }
+}

@@ -1,0 +1,688 @@
+{
+    "Landing": {
+        "nav": {
+            "features": "Funktionen",
+            "difference": "Der Unterschied",
+            "logIn": "Anmelden",
+            "getStarted": "Loslegen",
+            "product": "Produkt",
+            "documentation": "Dokumentation"
+        },
+        "hero": {
+            "systemOnline": "Deterministische Demo",
+            "titlePart1": "Ihre Stimme,",
+            "titlePart2": "Bewahrt.",
+            "description": "Erkunden Sie, wie eine strukturierte Identität und synthetische Erinnerungen eine deterministische, überprüfbare Texttransformation steuern.",
+            "startSetup": "Identitäts-Setup starten",
+            "viewDocs": "Dokumentation anzeigen",
+            "freeToStart": "Keine Zugangsdaten",
+            "localStorage": "Lokaler Demo-Zustand",
+            "noTraining": "Keine Anbieteraufrufe",
+            "visual": {
+                "raw": "ROH",
+                "processing": "VERARBEITUNG",
+                "preserved": "BEWAHRT",
+                "detectingStyle": "Stil wird erkannt...",
+                "voiceMatch": "Simuliertes Audit: 9,2"
+            }
+        },
+        "integrations": {
+            "seamlesslyIntegratesWith": "Überprüfbare Demo-Belege"
+        },
+        "pipeline": {
+            "engineeringPipeline": "Engineering-Pipeline",
+            "howItWorks": "So funktioniert es",
+            "howItWorksDescription": "Vom Rohinput zur strukturierten Identität in drei transparenten Schritten.",
+            "interviewTitle": "Das Interview",
+            "interviewDescription": "Ein kurzes Gespräch, um Ihre Nuancen zu erfassen. Wir fragen nach Ihren Präferenzen, Ihrem Format und Ihrem Ton.",
+            "extractionTitle": "Die Extraktion",
+            "extractionDescription": "Ihr Stil wird in einen portablen JSON-Fingerabdruck kompiliert. Struktur statt Magie.",
+            "filterTitle": "Der Filter",
+            "filterDescription": "Transformieren Sie synthetischen Text mit deterministischen Regeln und prüfen Sie jede Änderung.",
+            "miniUi": {
+                "userPreference": "\"Ich bevorzuge direkte, prägnante Sätze. Kein Geschwafel.\"",
+                "alignment": "Ausrichtung",
+                "identityMatches": "Identitätsübereinstimmungen"
+            },
+            "initializePipeline": "Pipeline initialisieren"
+        },
+        "differenceSection": {
+            "differenceTitle": "Der Unterschied sind Sie",
+            "differenceSubtitle": "Sehen Sie, wie Resonate robotische Ausgaben in Ihre einzigartige Stimme verwandelt.",
+            "standardOutput": "Standardausgabe",
+            "standardOutputExample": "Es ist entscheidend, dass das Team sich auf die strategischen Ziele für das dritte Quartal einigt. Um eine erfolgreiche Lieferung bis Oktober sicherzustellen, müssen wir funktionsübergreifende Zusammenarbeit nutzen und unsere Workflows für Effizienz optimieren.",
+            "yourVoice": "Ihre Stimme",
+            "preservedIdentity": "Bewahrte Identität",
+            "yourVoiceExample": "Hey Team, kurzer Hinweis zu den Q3-Synergiezielen. Wir müssen wirklich beim funktionsübergreifenden Austausch nachlegen, wenn wir bis Oktober liefern wollen. Lasst uns den Prozess nicht überkomplizieren — bleibt schlank.",
+            "match": "Übereinstimmung"
+        },
+        "architecture": {
+            "architectureTitle": "Architektur der Identität",
+            "architectureDescription": "Eine publikumsgeeignete Simulation identitätsgesteuerter Transformation mit expliziten Speicher-, Anbieter-, Audit- und Wiederholungsgrenzen.",
+            "resonateEngine": "Resonate Engine",
+            "analysis": "Analyse",
+            "injection": "Injection",
+            "reranking": "Audit + Korrektur",
+            "preserved": "Bewahrt",
+            "output": "Ausgabe"
+        },
+        "privacy": {
+            "localPrivacy": "Speichergrenze der Demo",
+            "localPrivacyDescription": "Diese Demo speichert ausschließlich synthetische Daten im Browser und ruft keine Anbieter, entfernten Datenbanken, Authentifizierungs- oder Zahlungsdienste auf. Diese Garantie gilt nicht für den historischen Prototyp."
+        },
+        "developerApi": {
+            "developerApiTitle": "Überprüfbare Simulation",
+            "developerApiDescription": "Die Demo zeigt deterministische Transformations- und Audit-Schritte. Sie ist keine öffentliche Entwickler-API.",
+            "overhead": "externe Anbieteraufrufe",
+            "zeroLatency": "Fest verriegelte Demo-Grenze",
+            "zeroLatencyDescription": "Der Code erzwingt lokales synthetisches Verhalten. Umgebungsvariablen können keine Anbieter, entfernten Schreibvorgänge, echte Anmeldung oder Abrechnung aktivieren.",
+            "traditionalHook": "Kein Benchmark"
+        },
+        "identityStructure": {
+            "developerFirst": "Entwicklerorientiert",
+            "identityStructured": "Ihre Identität, strukturiert.",
+            "identityStructuredDescription": "Die Demo zeigt eine synthetische Persona als überprüfbares JSON: Ton, Wortschatz, Formatierung, Werte und explizite Regeln.",
+            "portable": "Portabel",
+            "modelAgnostic": "Überprüfbar",
+            "versioned": "Versioniert",
+            "gitCompatible": "Git-kompatibel",
+            "filename": "identity.json",
+            "example": {
+                "nameValue": "\"Tech-Leiter\"",
+                "toneValue": "\"Direkt\"",
+                "styleValue": "\"Empathisch\"",
+                "keyword1": "\"Skalierbarkeit\"",
+                "keyword2": "\"Einfluss\""
+            }
+        },
+        "audience": {
+            "whoIsResonateFor": "Für wen ist Resonate?",
+            "founders": "Gründer",
+            "foundersDescription": "Prüfen Sie, wie eine synthetische Gründer-Persona generische Geschäftssprache mit sichtbaren Regeln verändert.",
+            "creators": "Creator",
+            "creatorsDescription": "Prüfen Sie Vorher und Nachher ohne Behauptung einer Live-Generierung oder gemessenen Stiltreue.",
+            "supportTeams": "Support-Teams",
+            "supportTeamsDescription": "Wechseln Sie zu einer synthetischen Support-Persona und prüfen Sie die deterministische Änderung.",
+            "configuration": "Konfiguration"
+        },
+        "branding": {
+            "tagline": "Eine deterministische Demo für strukturierte Identität, synthetische Erinnerung, Audit und Korrektur.",
+            "madeWithPrecision": "Mit Präzision geschaffen für Schreibende."
+        }
+    },
+    "Settings": {
+        "title": "Einstellungen",
+        "description": "Verwalten Sie Ihr Kommandozentrum.",
+        "language": "Sprache",
+        "save": "Änderungen speichern",
+        "subtitle": "Verwalten Sie Ihr Kommandozentrum.",
+        "sections": {
+            "general": "Allgemein",
+            "account": "Konto",
+            "notifications": "Benachrichtigungen",
+            "apiIntegrations": "API und Integrationen",
+            "billing": "Abrechnung",
+            "avatar": "Avatar",
+            "profilePicture": "Profilbild",
+            "profileInformation": "Profilinformationen",
+            "plan": "Plan",
+            "timezone": "Zeitzone",
+            "workflowPreferences": "Workflow und Präferenzen",
+            "privacyData": "Datenschutz und Daten",
+            "accountCredentials": "Kontozugangsdaten",
+            "dataManagement": "Datenverwaltung",
+            "personalAccessTokens": "Persönliche Zugriffstoken",
+            "subscriptionStatus": "Synthetischer Tarifzustand",
+            "usageLimits": "Synthetische Nutzung"
+        },
+        "avatar": {
+            "uploadDescription": "Wählen Sie einen browserlokalen Demo-Avatar; es wird kein Bild an einen Remote-Dienst gesendet.",
+            "remove": "Entfernen",
+            "uploadNew": "Neuen Avatar hochladen"
+        },
+        "profile": {
+            "displayName": "Anzeigename"
+        },
+        "plan": {
+            "power": "power",
+            "change": "Ändern"
+        },
+        "languageSection": {
+            "label": "Sprache"
+        },
+        "timezone": {
+            "label": "Zeitzone",
+            "current": "UTC"
+        },
+        "workflow": {
+            "defaultLandingPage": "Standard-Startseite",
+            "defaultLandingPageDescription": "Die erste Seite, die Sie nach der Anmeldung sehen.",
+            "dashboard": "dashboard",
+            "autoCopy": "Automatisch in die Zwischenablage kopieren",
+            "autoCopyDescription": "Kopiert automatisch das Ergebnis, wenn eine Umschreibung eine Bewertung von über 8.0 erreicht.",
+            "clearInputOnSuccess": "Eingabe nach Erfolg löschen",
+            "clearInputOnSuccessDescription": "Löscht das Eingabefeld automatisch nach einer erfolgreichen Transformation."
+        },
+        "privacy": {
+            "historyRetention": "Aufbewahrungsdauer des Verlaufs",
+            "historyDescription": "Filtert den browserlokalen synthetischen Verlauf. Eine Server-Aufbewahrungsrichtlinie wird nicht zugesichert.",
+            "forever": "für immer"
+        },
+        "accountCredentials": {
+            "email": "E-Mail-Adresse",
+            "emailValue": "demo@resonate.local",
+            "emailDescription": "Synthetische Adresse der simulierten Anmeldeoberfläche.",
+            "cannotChange": "Kann nicht geändert werden"
+        },
+        "dataManagement": {
+            "description": "Prüfen oder exportieren Sie browserlokale synthetische Demo-Daten.",
+            "exportYourData": "Daten exportieren",
+            "exportYourDataDescription": "Laden Sie eine Kopie aller Ihrer Personas, Erinnerungen und Transformationsverläufe im JSON-Format herunter.",
+            "exportData": "Daten exportieren",
+            "deleteAccount": "Kontolöschung simulieren",
+            "deleteAccountDescription": "Führen Sie die Oberfläche aus, ohne ein externes Konto zu löschen.",
+            "deleteWarning": "Nur Demo: Browserlokaler Zustand wird nicht an einen Server gesendet.",
+            "deleteAccountButton": "Simulation starten",
+            "comingSoon": "Dieser Abschnitt ist bald verfügbar."
+        },
+        "personalAccessTokens": {
+            "description": "Diese Demo stellt keine programmgesteuerten Zugriffsschlüssel bereit.",
+            "generateNewToken": "In der Demo nicht verfügbar",
+            "defaultToken": "Standard-Token",
+            "hidden": "(Ausgeblendet)",
+            "securityNote": "Es wird kein Token erstellt oder gespeichert."
+        },
+        "subscriptionStatus": {
+            "currentPlan": "Synthetischer Tarif",
+            "planName": "power",
+            "billingCycle": "Abrechnung",
+            "billingCycleValue": "Nicht zutreffend",
+            "nextRenewal": "Verlängerung",
+            "nextRenewalValue": "Keine",
+            "manageSubscription": "Kein Abrechnungsportal in der Demo"
+        },
+        "usageLimits": {
+            "transformations": "Transformationen",
+            "transformationsValue": "1 / Unbegrenzt",
+            "resetInfo": "Keine geplante Rücksetzung; dieser Zähler ist synthetisch."
+        },
+        "actions": {
+            "saveChanges": "Änderungen speichern"
+        }
+    },
+    "Layout": {
+        "dashboard": "Dashboard",
+        "transform": "Text transformieren",
+        "editor": "Identitätseditor",
+        "history": "Verlauf",
+        "analytics": "Analytik",
+        "memory": "Gedächtnis & Kontext",
+        "personas": "Personas",
+        "architecture": "Architektur",
+        "plans": "Pläne",
+        "settings": "Einstellungen",
+        "signOut": "Abmelden",
+        "guest": "Gast",
+        "user": "Benutzer",
+        "tier": {
+            "free": "Resonate Kostenlos",
+            "pro": "Resonate Pro",
+            "power": "Resonate Power",
+            "notLoggedIn": "Nicht angemeldet"
+        }
+    },
+    "Dashboard": {
+        "error": {
+            "title": "Fehler",
+            "retry": "Wiederholen",
+            "failedToLoadIdentity": "Identitätsprofil konnte nicht geladen werden",
+            "failedToLoadHistory": "Transformationsverlauf konnte nicht geladen werden",
+            "failedToLoadData": "Dashboard-Daten konnten nicht geladen werden. Bitte versuchen Sie es erneut.",
+            "notLoggedIn": "Sie müssen eingeloggt sein, um Text zu transformieren.",
+            "transformationFailed": "Transformation fehlgeschlagen: {error}",
+            "unknownError": "Unbekannter Fehler"
+        },
+        "header": {
+            "greeting": "Guten Morgen, {name}.",
+            "fallbackName": "Benutzer",
+            "subtitle": "Was schreiben wir heute um?"
+        },
+        "identityHud": {
+            "active": "Aktiv: {tone}",
+            "activeFallback": "Aktiv: Allgemein",
+            "activeIdentity": "Aktive Identität",
+            "live": "LIVE",
+            "toneAndStyle": "Ton & Stil",
+            "coreValues": "Kernwerte",
+            "editProfile": "Profil bearbeiten →",
+            "createIdentity": "Identität erstellen"
+        },
+        "workbench": {
+            "resonatedOutput": "Resonierte Ausgabe",
+            "newRewrite": "Neue Umschreibung",
+            "copied": "Kopiert",
+            "copyText": "Text kopieren",
+            "alignedWith": "Abgestimmt auf Ihr {tone} Profil",
+            "placeholder": "Fügen Sie hier Ihren rohen KI-Entwurf ein...",
+            "resonating": "Resoniere...",
+            "resonateText": "Text transformieren"
+        },
+        "recentActivity": {
+            "title": "Kürzliche Umschreibungen",
+            "viewAll": "Gesamten Verlauf anzeigen →",
+            "clickToCopy": "Zum Kopieren klicken",
+            "empty": "Keine kürzlichen Transformationen gefunden.",
+            "time": {
+                "justNow": "Gerade eben",
+                "minutesAgo": "vor {minutes}m",
+                "hoursAgo": "vor {hours}h",
+                "daysAgo": "vor {days}d"
+            }
+        }
+    },
+    "Transform": {
+        "upgradeToast": "Anbieterauswahl ist in der deterministischen Demo deaktiviert",
+        "authError": "Nicht authentifiziert",
+        "transformationFailed": "Transformation fehlgeschlagen: {error}",
+        "unknownError": "Unbekannter Fehler",
+        "title": "Kommandozentrale",
+        "clean": "Reinigen",
+        "diffView": "Diff-Ansicht",
+        "refine": "Verfeinern",
+        "parameters": "Parameter",
+        "insights": "Erkenntnisse",
+        "refinePanel": {
+            "contextualRefinements": "Kontextuelle Verfeinerungen",
+            "placeholder": "z.B. 'Mach es schlagkräftig für Slack', 'Dies ist eine formelle E-Mail'...",
+            "quickChips": "Schnell-Chips",
+            "chips": {
+                "Brief": "Kurz",
+                "Professional": "Professionell",
+                "Empathetic": "Empathisch",
+                "Slack": "Slack",
+                "Email": "E-Mail",
+                "Linkedin": "LinkedIn"
+            }
+        },
+        "parametersPanel": {
+            "temperature": "Temperatur"
+        },
+        "editor": {
+            "inputPlaceholder": "Fügen Sie hier Ihren rohen Entwurf ein...",
+            "clear": "Löschen",
+            "readyToResonate": "Bereit für die Transformation"
+        },
+        "output": {
+            "alignmentScore": "Ausrichtungswert",
+            "copy": "Kopieren"
+        },
+        "insightsPanel": {
+            "analysis": "Analyse",
+            "toneMatch": "Ton-Übereinstimmung",
+            "whyThisGrade": "Warum diese Note?",
+            "improvement": "Verbesserung",
+            "generateToSee": "Generieren Sie eine Transformation, um eine detaillierte Analyse zu sehen.",
+            "transformLogic": "Transformationslogik"
+        }
+    },
+    "History": {
+        "title": "Transformations-Feed",
+        "description": "Überprüfen Sie Ihre vergangenen Resonanzen und Identitätsversionen.",
+        "tabs": {
+            "feed": "Feed",
+            "versions": "Versionen"
+        },
+        "back": "Zurück",
+        "search": {
+            "placeholder": "Innerhalb von Transformationen suchen...",
+            "clear": "Suche löschen"
+        },
+        "sort": {
+            "date": "Nach Datum sortieren",
+            "score": "Nach Bewertung sortieren"
+        },
+        "error": {
+            "title": "Fehler beim Laden des Feeds",
+            "loginVersions": "Sie müssen eingeloggt sein, um Versionen anzuzeigen.",
+            "loginRestore": "Sie müssen eingeloggt sein, um Versionen wiederherzustellen.",
+            "restoreFailed": "Version konnte nicht wiederhergestellt werden",
+            "retry": "Wiederholen"
+        },
+        "loading": {
+            "feed": "Lade Transformations-Feed...",
+            "versions": "Lade Versionen..."
+        },
+        "empty": {
+            "transformations": "Keine Transformationen gefunden",
+            "transformationsSubtitle": "Gehen Sie zum Dashboard, um Ihre erste Resonanz zu erstellen.",
+            "transformationsSearch": "Versuchen Sie, Ihre Suchbegriffe anzupassen.",
+            "versions": "Noch keine Identitätsversionen.",
+            "versionsSubtitle": "Identitätsversionen erscheinen hier, sobald sie erstellt wurden."
+        },
+        "card": {
+            "alignment": "Ausrichtung",
+            "from": "Von:",
+            "copy": "Kopieren",
+            "originalInput": "Ursprüngliche Eingabe",
+            "resonatedOutput": "Resonierte Ausgabe",
+            "close": "Schließen",
+            "copyResult": "Ergebnis kopieren"
+        },
+        "versionCard": {
+            "version": "Version",
+            "created": "Erstellt",
+            "edit": "Diese Version bearbeiten",
+            "rollback": "Zurücksetzen auf V{version}",
+            "changes": "Änderungen",
+            "none": "Keine",
+            "noChanges": "Keine Konfigurationsänderungen erkannt.",
+            "initial": "Initiale Version erstellt.",
+            "viewConfig": "Vollständige Konfiguration anzeigen",
+            "hideConfig": "Vollständige Konfiguration ausblenden",
+            "jsonSnapshot": "Vollständiger JSON-Schnappschuss",
+            "live": "Aktive Demo"
+        },
+        "time": {
+            "justNow": "Gerade eben",
+            "minutesAgo": "vor {minutes} Minuten",
+            "hoursAgo": "vor {hours} Stunden",
+            "today": "Heute",
+            "yesterday": "Gestern",
+            "daysAgo": "vor {days} Tagen"
+        }
+    },
+    "Analytics": {
+        "title": "Synthetischer Identitätsbericht",
+        "subtitle": "Prüfen Sie deterministische Analysen aus dem synthetischen Demo-Verlauf.",
+        "systemOnline": "Synthetischer Datensatz",
+        "alignment": "Simulierte Ausrichtung",
+        "drift": {
+            "title": "Abweichungs-Monitor",
+            "stable": "Stabil",
+            "detected": "Abweichung Erkannt",
+            "radarTitle": "Abweichungs-Radar",
+            "radarDescription": "Die Lücke zwischen <azure>Blau</azure> und <slate>Grau</slate> stellt die Identitätsabweichung dar."
+        },
+        "metrics": {
+            "identityAlignmentScore": "Simulierter Ausrichtungswert",
+            "totalOps": "Synthetische Einträge",
+            "latency": "Gemessene Latenz"
+        },
+        "velocity": {
+            "title": "Identitäts-Geschwindigkeit",
+            "notEnoughData": "Nicht genügend Daten zur Berechnung der Geschwindigkeit"
+        },
+        "spread": {
+            "title": "Punkteverteilung"
+        },
+        "signature": {
+            "title": "Signatur-Cloud",
+            "signature": "Signatur",
+            "intrusion": "Intrusion"
+        },
+        "insights": {
+            "title": "Fehlausrichtungs-Erkenntnisse",
+            "toneViolations": "Ton-Verstöße",
+            "toneViolationsDesc": "Passives Sprachverhalten & generische Formulierungen erkannt",
+            "vocabBreaches": "Vokabel-Verstöße",
+            "vocabBreachesDesc": "Verwendung verbotener Wörter '{word1}', '{word2}'",
+            "noToneViolations": "Keine signifikanten Ton-Verstöße erkannt.",
+            "bannedWordMessage": "Diese Wörter verwässern Ihre einzigartige Markenstimme.",
+            "usingTheWord": "Verwendung des Wortes",
+            "inIntro": "in Einleitung...",
+            "createsRich": "...erzeugt ein reiches",
+            "of": "von..."
+        },
+        "empty": {
+            "title": "Noch keine Identitätsdaten",
+            "description": "Beginnen Sie mit der Texttransformation, um Ihren Bericht zu erstellen.",
+            "button": "Zum Transformer"
+        },
+        "attributes": {
+            "Tone": "Ton",
+            "Formality": "Formalität",
+            "Directness": "Direktheit",
+            "Humor": "Humor",
+            "Empathy": "Empathie"
+        }
+    },
+    "Memory": {
+        "title": "Kontext-Studio",
+        "subtitle": "Prüfen Sie den synthetischen Kontext des deterministischen Simulators.",
+        "brainStrength": "Kontextabdeckung",
+        "points": "Demo-Punkte",
+        "scanning": "Synthetischer Kontext wird gelesen...",
+        "emptyState": {
+            "title": "Wissen leer",
+            "description": "Noch sind keine synthetischen Erinnerungen aktiv.\nFügen Sie mit einer Vorlage browserlokalen Demo-Kontext hinzu."
+        },
+        "templates": {
+            "title": "Kontext-Vorlagen",
+            "role": {
+                "label": "Meine Rolle",
+                "content": "Rolle: [Titel]\nHauptverantwortlichkeiten:\n- [Verantwortlichkeit 1]\n- [Verantwortlichkeit 2]"
+            },
+            "project": {
+                "label": "Aktuelles Projekt",
+                "content": "Projektname: [Name]\nZiel: [Ziel]\nFrist: [Datum]\nStatus: [Aktiv/Planung]"
+            },
+            "team": {
+                "label": "Teammitglieder",
+                "content": "Team-Kontext:\n- [Name] ist [Rolle]\n- [Name] kümmert sich um [Bereich]"
+            },
+            "prefs": {
+                "label": "Präferenzen",
+                "content": "Präferenz: [Kommunikation/Arbeitsstil]\nEinschränkung: [z.B. Keine Meetings am Freitag]\nGrund: [Kontext]"
+            }
+        },
+        "input": {
+            "title": "Neue Erinnerung",
+            "placeholder": "Geben Sie einen Fakt, eine Regel oder eine Präferenz ein...",
+            "submit": "Zum Gedächtnis hinzufügen",
+            "clearTemplate": "Vorlage löschen",
+            "proTip": {
+                "title": "Profi-Tipp",
+                "content": "Seien Sie spezifisch. Statt \"Ich mag kurze E-Mails\", versuchen Sie \"Einschränkung: Begrenzen Sie E-Mail-Antworten auf maximal 3 Sätze.\""
+            }
+        },
+        "categories": {
+            "Identity": "Kernidentität",
+            "Constraints": "Aktive Einschränkungen",
+            "Projects": "Projektdaten",
+            "General": "Allgemeiner Kontext"
+        },
+        "actions": {
+            "deactivate": "Erinnerung deaktivieren",
+            "activate": "Erinnerung aktivieren"
+        },
+        "errors": {
+            "loginRequiredSave": "Sie müssen eingeloggt sein, um Erinnerungen zu speichern.",
+            "saveFailed": "Speichern der Erinnerung fehlgeschlagen",
+            "loginRequiredDelete": "Sie müssen eingeloggt sein, um Erinnerungen zu löschen.",
+            "deleteFailed": "Löschen der Erinnerung fehlgeschlagen",
+            "updateFailed": "Statusaktualisierung fehlgeschlagen"
+        },
+        "lockedData": {
+            "role": "Rolle: Senior Software-Architekt",
+            "tone": "Ton: Professionell, Direkt",
+            "constraint": "Einschränkung: Keine Meetings am Morgen"
+        }
+    },
+    "Plans": {
+        "title": "Pläne",
+        "subtitle": "Prüfen Sie synthetische Tarifzustände; es wird kein Abonnement erstellt."
+    },
+    "Pricing": {
+        "title": "Simulierte Tarifzustände erkunden",
+        "subtitle": "Schaltflächen ändern nur den browserlokalen Demo-Zustand; es gibt keinen Checkout, keine Abbuchung, Testphase oder Subscription.",
+        "popular": "Beliebt",
+        "currentPlan": "Aktueller Plan",
+        "downgrade": "Herabstufen",
+        "switchPlan": "Plan wechseln",
+        "startFreeTrial": "Synthetischen Zustand wählen",
+        "getStarted": "Loslegen",
+        "compareFeatures": "Simulierte Funktionszugänge",
+        "featureHighlights": "Funktions-Highlights",
+        "yes": "Ja",
+        "no": "Nein",
+        "tiers": {
+            "free": {
+                "name": "Free",
+                "description": "Der Einstieg",
+                "features": {
+                    "transformations": "50 Transformationen",
+                    "personas": "1 Persona",
+                    "speed": "Deterministischer Simulator"
+                }
+            },
+            "pro": {
+                "name": "Pro",
+                "description": "Täglicher Begleiter",
+                "features": {
+                    "transformations": "2.000 Transformationen",
+                    "personas": "5 Personas",
+                    "speed": "Deterministischer Simulator",
+                    "memory": "Gedächtnis"
+                }
+            },
+            "power": {
+                "name": "Power",
+                "description": "Der Skalierer",
+                "features": {
+                    "transformations": "Unbegrenzte Transformationen",
+                    "personas": "Unbegrenzte Personas",
+                    "analytics": "Analytik",
+                    "access": "Nur synthetischer Zustand"
+                }
+            }
+        },
+        "comparison": {
+            "features": {
+                "transformations": "Transformationen",
+                "personas": "Personas",
+                "aiModel": "KI-Modell",
+                "longTermMemory": "Langzeitgedächtnis",
+                "analyticsDashboard": "Analytik-Dashboard",
+                "prioritySupport": "Prioritäts-Support",
+                "apiAccess": "Öffentliche API"
+            },
+            "values": {
+                "50mo": "50/Monat",
+                "2000mo": "2.000/Monat",
+                "unlimited": "Unbegrenzt",
+                "gpt4omini": "Deterministischer Simulator",
+                "geminiFlash": "Deterministischer Simulator"
+            }
+        }
+    },
+    "IdentityEditor": {
+        "messages": {
+            "noData": "Keine Identitätsdaten verfügbar. Bitte schließen Sie das Onboarding ab.",
+            "saved": "Identitätskonfiguration gespeichert",
+            "cannotSave": "Speichern nicht möglich: Fehlende Identitätsdaten",
+            "saveError": "Speichern der Identitätsdaten fehlgeschlagen",
+            "loadError": "Laden der Identitätsdaten fehlgeschlagen"
+        },
+        "header": {
+            "namePlaceholder": "Name der Identität",
+            "unsavedChanges": "Ungespeicherte Änderungen",
+            "download": "Herunterladen",
+            "hideJson": "JSON ausblenden",
+            "viewJson": "JSON anzeigen",
+            "discard": "Verwerfen",
+            "saveVersion": "Version speichern"
+        },
+        "tabs": {
+            "voice": "Kernstimme",
+            "vocabulary": "Vokabular",
+            "values": "Werte & Ethik",
+            "rules": "Regelwerk",
+            "json": "JSON-Quelle"
+        },
+        "voice": {
+            "title": "Stimm-Kalibrierer",
+            "subtitle": "Feinabstimmung, wie Ihre Persona klingt und kommuniziert.",
+            "toneDescriptors": "Ton-Deskriptoren",
+            "selectAll": "Alle zutreffenden auswählen",
+            "tones": {
+                "Professional": "Professionell",
+                "Conversational": "Gesprächig",
+                "Authoritative": "Autoritär",
+                "Friendly": "Freundlich",
+                "Empathetic": "Empathisch",
+                "Witty": "Witzig",
+                "Academic": "Akademisch",
+                "Urgent": "Dringend",
+                "Optimistic": "Optimistisch"
+            },
+            "formality": {
+                "label": "Formalitätsgrad",
+                "Casual": "Locker",
+                "Neutral": "Neutral",
+                "Formal": "Formell",
+                "descriptions": {
+                    "Casual": "Lockere Syntax, verwendet Abkürzungen, freundliche Atmosphäre.",
+                    "Neutral": "Klare, standardmäßige Kommunikation ohne starke stilistische Tendenz.",
+                    "Formal": "Korrekte Grammatik, vollständige Sätze, professionelles Auftreten.",
+                    "default": "Wählen Sie einen Formalitätsgrad, um Details zu sehen."
+                }
+            },
+            "directness": {
+                "label": "Direktheitsskala",
+                "Concise": "Prägnant",
+                "Balanced": "Ausgewogen",
+                "Elaborate": "Ausführlich",
+                "descriptions": {
+                    "Concise": "Stichpunkte, kurze Sätze, kein Geschwafel.",
+                    "Balanced": "Liefert Kontext, respektiert aber die Zeit.",
+                    "Elaborate": "Detailliertes Erzählen und gründlicher Kontext.",
+                    "default": "Wählen Sie einen Direktheitsgrad, um Details zu sehen."
+                }
+            },
+            "nuance": {
+                "label": "Nuancen & Anweisungen",
+                "exceptionHandler": "Ausnahmebehandlung",
+                "placeholder": "Fügen Sie spezifische Anweisungen hinzu, die den obigen Einstellungen trotzen (z.B. 'Ich bin normalerweise formell, aber ich benutze Emojis in internen Slack-Nachrichten')."
+            }
+        },
+        "vocabulary": {
+            "frequent": {
+                "title": "Häufiges Vokabular",
+                "subtitle": "Wörter und Phrasen, die diese Persona bevorzugt.",
+                "placeholder": "Geben Sie ein Wort ein und drücken Sie Enter..."
+            },
+            "restricted": {
+                "title": "Eingeschränktes Vokabular",
+                "subtitle": "Wörter, die diese Persona niemals verwenden sollte.",
+                "placeholder": "Geben Sie ein verbanntes Wort ein und drücken Sie Enter..."
+            }
+        },
+        "values": {
+            "core": {
+                "title": "Kernwerte",
+                "placeholder": "Wert hinzufügen..."
+            },
+            "ethics": {
+                "title": "Ethik & Richtlinien",
+                "placeholder": "Ethik hinzufügen..."
+            }
+        },
+        "rules": {
+            "always": {
+                "title": "Immer-Regeln",
+                "badge": "Hohe Priorität",
+                "placeholder": "Fügen Sie eine neue 'Immer'-Regel hinzu..."
+            },
+            "never": {
+                "title": "Niemals-Regeln",
+                "badge": "Negative Einschränkungen",
+                "placeholder": "Fügen Sie eine neue 'Niemals'-Regel hinzu..."
+            },
+            "add": "Hinzufügen"
+        },
+        "jsonView": {
+            "title": "Live-Vorschau",
+            "close": "Schließen"
+        }
+    }
+}

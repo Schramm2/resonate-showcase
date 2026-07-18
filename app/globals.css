@@ -1,0 +1,226 @@
+@import "tailwindcss";
+@config "../tailwind.config.ts";
+
+/*
+ * Current visual contract: DESIGN.md
+ * RGB channel tokens keep Tailwind opacity modifiers working in both themes.
+ */
+:root {
+  color-scheme: light;
+  --paper: 244 246 241;
+  --ink: 23 32 29;
+  --ink-light: 78 91 85;
+  --ink-faint: 210 217 210;
+  --paleslate: 231 235 229;
+  --paleslate-dark: 211 217 210;
+  --azure: 36 87 214;
+  --azure-hover: 24 69 184;
+  --azure-light: 219 229 255;
+  --azure-faint: 236 241 255;
+  --highlight: 166 90 18;
+  --highlight-light: 255 241 218;
+  --highlight-dark: 119 61 8;
+  --gunmetal: 23 28 26;
+  --gunmetal-light: 37 45 41;
+  --mint: 24 122 91;
+  --mint-hover: 16 99 73;
+  --surface-elevated: 252 253 249;
+  --surface-recessed: 238 241 235;
+  --border: 211 217 210;
+  --shadow-color: 30 49 41;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: 18 24 22;
+  --ink: 235 240 234;
+  --ink-light: 177 188 181;
+  --ink-faint: 57 67 62;
+  --paleslate: 27 35 32;
+  --paleslate-dark: 49 60 55;
+  --azure: 115 150 244;
+  --azure-hover: 143 171 247;
+  --azure-light: 42 57 92;
+  --azure-faint: 27 37 61;
+  --highlight: 225 157 80;
+  --highlight-light: 72 48 25;
+  --highlight-dark: 246 188 112;
+  --gunmetal: 10 14 13;
+  --gunmetal-light: 25 31 29;
+  --mint: 79 184 144;
+  --mint-hover: 104 205 166;
+  --surface-elevated: 26 33 30;
+  --surface-recessed: 14 19 17;
+  --border: 54 65 60;
+  --shadow-color: 4 9 7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: rgb(var(--paper));
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100dvh;
+  margin: 0;
+  background: rgb(var(--paper));
+  color: rgb(var(--ink));
+  font-family: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: rgb(var(--azure) / 0.2);
+  color: rgb(var(--ink));
+}
+
+:focus-visible {
+  outline: 2px solid rgb(var(--azure));
+  outline-offset: 3px;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  border: 3px solid transparent;
+  border-radius: 999px;
+  background: rgb(var(--ink) / 0.2);
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--ink) / 0.34);
+  background-clip: padding-box;
+}
+
+.display-type {
+  font-family: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+
+.text-pretty {
+  text-wrap: pretty;
+}
+
+.surface-elevated {
+  background: rgb(var(--surface-elevated));
+}
+
+.surface-recessed {
+  background: rgb(var(--surface-recessed));
+}
+
+.hairline {
+  border-color: rgb(var(--border));
+}
+
+.resonate-shadow {
+  box-shadow: 0 24px 80px rgb(var(--shadow-color) / 0.1);
+}
+
+.hero-plane {
+  background:
+    radial-gradient(circle at 86% 12%, rgb(var(--azure) / 0.16), transparent 30%),
+    linear-gradient(145deg, rgb(var(--surface-elevated)) 0%, rgb(var(--paper)) 64%);
+}
+
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    rgb(var(--paleslate)) 0%,
+    rgb(var(--paleslate-dark)) 50%,
+    rgb(var(--paleslate)) 100%
+  );
+  background-size: 200% 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .skeleton {
+    animation: skeleton-shift 1.6s ease-in-out infinite;
+  }
+
+  .route-enter {
+    animation: route-enter 420ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+}
+
+@keyframes skeleton-shift {
+  from { background-position: 200% 0; }
+  to { background-position: -200% 0; }
+}
+
+@keyframes route-enter {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Keep legacy secondary screens legible while they migrate to semantic tokens. */
+:root[data-theme="dark"] .bg-white,
+:root[data-theme="dark"] .bg-slate-50,
+:root[data-theme="dark"] .bg-slate-50\/50,
+:root[data-theme="dark"] .bg-slate-50\/80 {
+  background-color: rgb(var(--surface-elevated)) !important;
+}
+
+:root[data-theme="dark"] .bg-slate-100,
+:root[data-theme="dark"] .bg-slate-100\/50,
+:root[data-theme="dark"] .bg-slate-200 {
+  background-color: rgb(var(--paleslate)) !important;
+}
+
+:root[data-theme="dark"] .text-slate-900,
+:root[data-theme="dark"] .text-slate-800,
+:root[data-theme="dark"] .text-black {
+  color: rgb(var(--ink)) !important;
+}
+
+:root[data-theme="dark"] .text-slate-700,
+:root[data-theme="dark"] .text-slate-600,
+:root[data-theme="dark"] .text-slate-500,
+:root[data-theme="dark"] .text-slate-400 {
+  color: rgb(var(--ink-light)) !important;
+}
+
+:root[data-theme="dark"] .border-slate-100,
+:root[data-theme="dark"] .border-slate-200,
+:root[data-theme="dark"] .border-slate-300 {
+  border-color: rgb(var(--border)) !important;
+}
