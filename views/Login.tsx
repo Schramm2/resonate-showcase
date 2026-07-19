@@ -148,8 +148,8 @@ export const Login: React.FC<LoginProps> = ({ onLogin, onNavigateToSignup, onBac
           {showResetPassword ? (
             <form onSubmit={handleResetPassword} className="mt-8 space-y-6">
               {resetSuccess ? (
-                <div className="rounded-xl border border-mint/20 bg-mint/8 p-5">
-                  <p className="font-semibold text-mint">Recovery simulation complete</p>
+                <div className="rounded-xl border border-success/20 bg-success/8 p-5">
+                  <p className="font-semibold text-success">Recovery simulation complete</p>
                   <p className="mt-2 text-sm leading-6 text-ink/55">No inbox, identity provider, or email service was contacted.</p>
                   <Button type="button" variant="secondary" onClick={() => {
                     setShowResetPassword(false);

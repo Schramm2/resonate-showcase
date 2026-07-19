@@ -354,7 +354,7 @@ export const Transform: React.FC = () => {
                 <p className="text-[11px] text-ink/42">Deterministic output</p>
               </div>
               {alignmentScore !== null && (
-                <button type="button" aria-label={`${alignmentScore.toFixed(1)} synthetic showcase score`} title="Synthetic showcase score" onClick={() => setShowInsights(true)} className="whitespace-nowrap rounded-lg bg-mint/10 px-2 py-1 font-mono text-[10px] font-semibold text-mint">
+                <button type="button" aria-label={`${alignmentScore.toFixed(1)} synthetic showcase score`} title="Synthetic showcase score" onClick={() => setShowInsights(true)} className="whitespace-nowrap rounded-lg bg-success/10 px-2 py-1 font-mono text-[10px] font-semibold text-success">
                   {alignmentScore.toFixed(1)}<span className="hidden 2xl:inline"> synthetic</span>
                 </button>
               )}
@@ -431,7 +431,7 @@ export const Transform: React.FC = () => {
                         <div key={step.attempt} className="border-l-2 border-ink/12 pl-4">
                           <div className="flex flex-wrap items-baseline justify-between gap-2">
                             <span className="text-xs font-semibold text-ink">Attempt {step.attempt}: {step.decision === 'retry' ? 'retry' : 'accept'}</span>
-                            <span className={`font-mono text-[10px] font-semibold ${step.decision === 'retry' ? 'text-highlight' : 'text-mint'}`}>{step.score.toFixed(1)}</span>
+                            <span className={`font-mono text-[10px] font-semibold ${step.decision === 'retry' ? 'text-highlight' : 'text-success'}`}>{step.score.toFixed(1)}</span>
                           </div>
                           <p className="mt-1 text-xs leading-5 text-ink/52">{step.findings.join(' ')}</p>
                         </div>

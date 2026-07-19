@@ -77,7 +77,7 @@ export const Memory: React.FC = () => {
       label: t('templates.prefs.label'),
       icon: Settings,
       template: t('templates.prefs.content'),
-      color: 'text-emerald-600'
+      color: 'text-azure'
     }
   ], [t]);
 
@@ -361,7 +361,7 @@ export const Memory: React.FC = () => {
             </div>
             <div className="w-24 h-2 bg-paleslate rounded-full overflow-hidden">
               <div
-                className="h-full bg-gradient-to-r from-azure to-luminousmint transition-all duration-500"
+                className="h-full bg-gradient-to-r from-azure to-azure-light transition-all duration-500"
                 style={{ width: `${brainHealth}%` }}
               />
             </div>
@@ -472,12 +472,12 @@ export const Memory: React.FC = () => {
                     // DUMMY CONTENT FOR LOCKED STATE
                     <>
                       {renderSection('Identity', [{ id: '1', content: t('lockedData.role'), created_at: '', isActive: true }, { id: '2', content: t('lockedData.tone'), created_at: '', isActive: true }], 'bg-azure text-azure')}
-                      {renderSection('Constraints', [{ id: '3', content: t('lockedData.constraint'), created_at: '', isActive: true }], 'bg-luminousmint text-emerald-700')}
+                      {renderSection('Constraints', [{ id: '3', content: t('lockedData.constraint'), created_at: '', isActive: true }], 'bg-azure/10 text-azure')}
                     </>
                   ) : (
                     <>
                       {renderSection('Identity', groupedMemories['Identity'], 'bg-azure text-azure')}
-                      {renderSection('Constraints', groupedMemories['Constraints'], 'bg-luminousmint text-emerald-700')}
+                      {renderSection('Constraints', groupedMemories['Constraints'], 'bg-azure/10 text-azure')}
                       {renderSection('Projects', groupedMemories['Projects'], 'bg-purple-500 text-purple-700')}
                       {renderSection('General', groupedMemories['General'], 'bg-slate-500 text-slate-700')}
                     </>

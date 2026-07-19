@@ -66,12 +66,12 @@ export const Verified: React.FC<VerifiedProps> = () => {
                                     />
                                 </div>
 
-                                {/* Mint Success Badge */}
+                                {/* Success badge */}
                                 <div
                                     className={`absolute -bottom-1 -right-1 bg-paper p-1 rounded-full shadow-md border border-slate-100 transition-all duration-500 delay-300 transform ${scanState === 'complete' ? 'scale-100 opacity-100' : 'scale-0 opacity-0'
                                         }`}
                                 >
-                                    <div className="bg-[#4ADE80] text-white p-1 rounded-full">
+                                    <div className="bg-success text-white p-1 rounded-full">
                                         <Check size={12} strokeWidth={4} />
                                     </div>
                                 </div>

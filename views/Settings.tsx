@@ -723,7 +723,7 @@ export const Settings: React.FC<{ onNavigate: (page: PageView) => void }> = ({ o
                             {/* Privacy & Data */}
                             <div className="md:col-span-2 pt-6 border-t border-slate-100 mt-2">
                                 <h4 className="text-sm font-bold text-slate-900 uppercase tracking-wider mb-6 flex items-center gap-2">
-                                    <div className="w-1 h-4 bg-emerald-500 rounded-full"></div>
+                                    <div className="w-1 h-4 bg-azure rounded-full"></div>
                                     {t('sections.privacyData')}
                                 </h4>
                                 <div>

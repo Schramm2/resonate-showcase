@@ -188,13 +188,13 @@ export const Dashboard: React.FC<{ onNavigate: (page: PageView) => void }> = ({ 
                     <div key={row.attempt} className="route-enter flex items-start gap-3">
                       <span
                         className={`mt-px flex h-[22px] w-[22px] shrink-0 items-center justify-center rounded-[7px] text-[10.5px] font-bold ${
-                          accepted ? 'bg-mint/10 text-mint' : 'bg-highlight-light text-highlight'
+                          accepted ? 'bg-success/10 text-success' : 'bg-highlight-light text-highlight'
                         }`}
                       >
                         {row.attempt}
                       </span>
                       <p className="text-[13px] leading-[21px] text-ink/65">
-                        <span className={`font-bold ${accepted ? 'text-mint' : 'text-highlight'}`}>
+                        <span className={`font-bold ${accepted ? 'text-success' : 'text-highlight'}`}>
                           {accepted ? 'Accepted' : 'Corrective retry'} · {row.score.toFixed(1)}
                         </span>{' '}
                         — {row.findings[0]}
@@ -219,7 +219,7 @@ export const Dashboard: React.FC<{ onNavigate: (page: PageView) => void }> = ({ 
                   type="button"
                   onClick={copyOutput}
                   className={`inline-flex h-9 items-center gap-1.5 rounded-[10px] px-4 text-[13px] font-semibold text-white transition-colors ${
-                    copied ? 'bg-mint' : 'bg-azure hover:bg-azure-hover'
+                    copied ? 'bg-success' : 'bg-azure hover:bg-azure-hover'
                   }`}
                 >
                   {copied ? <Check size={14} strokeWidth={2} /> : <Copy size={14} strokeWidth={2} />}
@@ -260,7 +260,7 @@ export const Dashboard: React.FC<{ onNavigate: (page: PageView) => void }> = ({ 
           <div className="flex items-center gap-5 rounded-2xl border border-ink/8 bg-surface-elevated px-5 py-3.5">
             <div>
               <p className="text-[10.5px] font-bold uppercase tracking-[0.12em] text-ink/40">Alignment</p>
-              <p className="mt-0.5 text-xl font-bold tracking-[-0.02em] text-mint">
+              <p className="mt-0.5 text-xl font-bold tracking-[-0.02em] text-success">
                 {alignmentAvg}
                 <span className="text-xs font-semibold text-ink/35"> avg</span>
               </p>
@@ -316,13 +316,13 @@ export const Dashboard: React.FC<{ onNavigate: (page: PageView) => void }> = ({ 
 
           <div className="rounded-2xl bg-gunmetal p-5 text-white">
             <p className="text-[11px] font-bold uppercase tracking-[0.13em] text-white/45">Voice drift</p>
-            <p className="mt-3 text-[15px] font-bold tracking-[-0.02em] text-mint">Stable</p>
+            <p className="mt-3 text-[15px] font-bold tracking-[-0.02em] text-success">Stable</p>
             <p className="mt-1.5 text-[12.5px] leading-5 text-white/55">No drift detected across your last 20 rewrites.</p>
             <div className="mt-3.5 flex h-[34px] items-end gap-[3px]">
               {DRIFT_BARS.map((height, index) => (
                 <span
                   key={index}
-                  className={`flex-1 rounded-t-[2px] ${index >= 11 ? 'bg-mint' : 'bg-white/20'}`}
+                  className={`flex-1 rounded-t-[2px] ${index >= 11 ? 'bg-success' : 'bg-white/20'}`}
                   style={{ height: `${height * 0.34}px` }}
                 />
               ))}
@@ -351,8 +351,8 @@ export const Dashboard: React.FC<{ onNavigate: (page: PageView) => void }> = ({ 
               <span className="hidden rounded-md bg-ink/[0.045] px-2 py-0.5 text-[11.5px] font-semibold text-ink/45 sm:inline">
                 {row.audit_attempts} {row.audit_attempts === 1 ? 'attempt' : 'attempts'}
               </span>
-              <span className="inline-flex items-center gap-1.5 text-xs font-bold text-mint">
-                <span className="h-1.5 w-1.5 rounded-full bg-mint" />
+              <span className="inline-flex items-center gap-1.5 text-xs font-bold text-success">
+                <span className="h-1.5 w-1.5 rounded-full bg-success" />
                 {row.alignment_score?.toFixed(1)}
               </span>
             </button>

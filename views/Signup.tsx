@@ -173,7 +173,7 @@ export const Signup: React.FC<SignupProps> = ({
 
             <div className="flex flex-wrap gap-2">
               {requirements.map((requirement) => (
-                <span key={requirement.label} className={`flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-[11px] font-semibold ${requirement.met ? 'border-mint/20 bg-mint/8 text-mint' : 'border-ink/10 text-ink/38'}`}>
+                <span key={requirement.label} className={`flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-[11px] font-semibold ${requirement.met ? 'border-success/20 bg-success/8 text-success' : 'border-ink/10 text-ink/38'}`}>
                   <Check size={12} strokeWidth={2} />
                   {requirement.label}
                 </span>

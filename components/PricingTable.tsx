@@ -95,7 +95,7 @@ export default function PricingTable() {
   const currentTier = profile?.subscription_tier || 'free';
   const Value = ({ value }: { value: string | boolean }) => typeof value === 'boolean'
     ? value
-      ? <Check size={17} strokeWidth={2} className="text-mint" />
+      ? <Check size={17} strokeWidth={2} className="text-success" />
       : <Minus size={17} strokeWidth={1.75} className="text-ink/25" />
     : <span>{value}</span>;
 
@@ -113,7 +113,7 @@ export default function PricingTable() {
         </div>
 
         {error && <div className="border-b border-red-500/15 bg-red-500/7 px-6 py-4 text-sm text-red-700">{error}</div>}
-        {notice && <div className="border-b border-mint/15 bg-mint/7 px-6 py-4 text-sm text-mint">{notice}</div>}
+        {notice && <div className="border-b border-success/15 bg-success/7 px-6 py-4 text-sm text-success">{notice}</div>}
 
         <div>
           {tiers.map((tier) => {

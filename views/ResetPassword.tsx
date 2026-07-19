@@ -97,14 +97,14 @@ export const ResetPassword: React.FC<ResetPasswordProps> = ({ onNavigate }) => {
         return (
             <div className="min-h-screen w-full flex items-center justify-center bg-gradient-to-br from-paper via-paleslate to-azure/5 p-4">
                 <div className="relative w-full max-w-md">
-                    <Card className="bg-white shadow-xl border-green-100">
+                    <Card className="bg-white shadow-xl border-success/20">
                         <CardHeader className="text-center space-y-4 pb-6">
                             <div className="flex justify-center">
-                                <div className="w-16 h-16 bg-green-50 rounded-full flex items-center justify-center mb-2 animate-bounce">
-                                    <CheckCircle size={32} className="text-green-500" />
+                                <div className="w-16 h-16 bg-success/10 rounded-full flex items-center justify-center mb-2 animate-bounce">
+                                    <CheckCircle size={32} className="text-success" />
                                 </div>
                             </div>
-                            <CardTitle className="text-2xl text-green-700">Password Updated</CardTitle>
+                            <CardTitle className="text-2xl text-success">Password Updated</CardTitle>
                         </CardHeader>
                         <CardContent className="text-center space-y-6">
                             <p className="text-ink/60">Your password has been changed successfully. Redirecting...</p>

@@ -32,7 +32,7 @@ const HERO_CHIPS = [
   },
   {
     text: 'audit 9.2 — accepted',
-    className: 'bg-mint/10 text-mint',
+    className: 'bg-success/10 text-success',
     caption: 'rewritten in your voice, trace saved to history',
     mono: 'audit: attempt 2 of 2',
   },
@@ -243,12 +243,12 @@ function StepCard({ index, className = '', style }: { index: number; className?:
         </div>
         <pre className="mt-6 whitespace-pre-wrap font-mono text-[13px] leading-[22px] text-white/75">
 {`{
-  `}<span className="text-azure-light">&quot;tone&quot;</span>: <span className="text-mint">&quot;Calm, direct, strategically warm&quot;</span>,{`
-  `}<span className="text-azure-light">&quot;directness&quot;</span>: <span className="text-mint">&quot;High&quot;</span>,{`
-  `}<span className="text-azure-light">&quot;values&quot;</span>: [<span className="text-mint">&quot;clarity&quot;</span>, <span className="text-mint">&quot;craft&quot;</span>, <span className="text-mint">&quot;trust&quot;</span>],{`
-  `}<span className="text-azure-light">&quot;avoid_words&quot;</span>: [<span className="text-mint">&quot;synergy&quot;</span>, <span className="text-mint">&quot;leverage&quot;</span>],{`
+  `}<span className="text-azure-light">&quot;tone&quot;</span>: <span className="text-white/70">&quot;Calm, direct, strategically warm&quot;</span>,{`
+  `}<span className="text-azure-light">&quot;directness&quot;</span>: <span className="text-white/70">&quot;High&quot;</span>,{`
+  `}<span className="text-azure-light">&quot;values&quot;</span>: [<span className="text-white/70">&quot;clarity&quot;</span>, <span className="text-white/70">&quot;craft&quot;</span>, <span className="text-white/70">&quot;trust&quot;</span>],{`
+  `}<span className="text-azure-light">&quot;avoid_words&quot;</span>: [<span className="text-white/70">&quot;synergy&quot;</span>, <span className="text-white/70">&quot;leverage&quot;</span>],{`
   `}<span className="text-azure-light">&quot;rules&quot;</span>: {`{`}{`
-    `}<span className="text-azure-light">&quot;always&quot;</span>: [<span className="text-mint">&quot;Make the useful part obvious first&quot;</span>]{`
+    `}<span className="text-azure-light">&quot;always&quot;</span>: [<span className="text-white/70">&quot;Make the useful part obvious first&quot;</span>]{`
   }
 }`}
         </pre>
@@ -276,9 +276,9 @@ function StepCard({ index, className = '', style }: { index: number; className?:
           </div>
         </div>
         <div className="grid grid-cols-[30px_1fr] gap-4">
-          <span className="flex h-[30px] w-[30px] items-center justify-center rounded-full bg-mint/10 text-[13px] font-bold text-mint">✓</span>
+          <span className="flex h-[30px] w-[30px] items-center justify-center rounded-full bg-success/10 text-[13px] font-bold text-success">✓</span>
           <div>
-            <p className="mt-0.5 text-[14.5px] font-semibold text-mint">Accepted at 9.2</p>
+            <p className="mt-0.5 text-[14.5px] font-semibold text-success">Accepted at 9.2</p>
             <p className="mt-1.5 text-[13.5px] leading-[22px] text-ink/55">Aligned with your identity. The full trace stays inspectable in History.</p>
           </div>
         </div>
@@ -635,7 +635,7 @@ export const Landing: React.FC<{
                 <p className="text-white/40">input ····· &quot;…we must leverage cross-functional…&quot;</p>
                 <p className="mt-2.5 text-highlight-dark">audit(1) → 6.4 · vocabulary breach: &quot;leverage&quot;</p>
                 <p className="mt-2.5 text-azure-light">retry(2) → rewrite with rules [always.1, vocab.4]</p>
-                <p className="mt-2.5 text-mint">audit(2) → 9.2 · accepted</p>
+                <p className="mt-2.5 text-success">audit(2) → 9.2 · accepted</p>
                 <p className="mt-2.5 text-white/40">output ···· &quot;Let&apos;s align across teams so launch…&quot;</p>
               </div>
               <div className="mt-[22px] flex flex-wrap gap-2.5">

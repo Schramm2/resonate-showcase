@@ -22,8 +22,8 @@
   --highlight-dark: 119 61 8;
   --gunmetal: 23 28 26;
   --gunmetal-light: 37 45 41;
-  --mint: 24 122 91;
-  --mint-hover: 16 99 73;
+  --success: 24 122 91;
+  --success-hover: 16 99 73;
   --surface-elevated: 252 253 249;
   --surface-recessed: 238 241 235;
   --border: 211 217 210;
@@ -47,8 +47,8 @@
   --highlight-dark: 246 188 112;
   --gunmetal: 10 14 13;
   --gunmetal-light: 25 31 29;
-  --mint: 79 184 144;
-  --mint-hover: 104 205 166;
+  --success: 79 184 144;
+  --success-hover: 104 205 166;
   --surface-elevated: 26 33 30;
   --surface-recessed: 14 19 17;
   --border: 54 65 60;

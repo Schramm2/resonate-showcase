@@ -39,9 +39,9 @@ const config: Config = {
           DEFAULT: 'rgb(var(--gunmetal) / <alpha-value>)',
           light: 'rgb(var(--gunmetal-light) / <alpha-value>)',
         },
-        mint: {
-          DEFAULT: 'rgb(var(--mint) / <alpha-value>)',
-          hover: 'rgb(var(--mint-hover) / <alpha-value>)'
+        success: {
+          DEFAULT: 'rgb(var(--success) / <alpha-value>)',
+          hover: 'rgb(var(--success-hover) / <alpha-value>)'
         }
       },
       keyframes: {

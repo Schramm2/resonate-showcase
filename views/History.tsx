@@ -376,7 +376,7 @@ export const HistoryPage: React.FC<{ onNavigate: (page: PageView) => void }> = (
                         }`}
                     >
                       {/* Side Status Bar (Visual Indicator) */}
-                      <div className={`absolute left-0 top-0 bottom-0 w-1 rounded-l-xl transition-colors ${isHigh ? 'bg-mint' : 'bg-highlight'
+                      <div className={`absolute left-0 top-0 bottom-0 w-1 rounded-l-xl transition-colors ${isHigh ? 'bg-success' : 'bg-highlight'
                         }`} />
 
                       <div className="p-5 pl-7 cursor-pointer" onClick={() => setExpandedCardId(isExpanded ? null : row.id)}>
@@ -386,7 +386,7 @@ export const HistoryPage: React.FC<{ onNavigate: (page: PageView) => void }> = (
                           <div className="flex-1 space-y-2">
                             {/* Score & Date Header */}
                             <div className="flex items-center gap-3 text-xs mb-1">
-                              <span className={`px-2 py-0.5 rounded-full font-bold ${isHigh ? 'bg-mint/10 text-mint-hover' : 'bg-highlight/10 text-yellow-700'
+                              <span className={`px-2 py-0.5 rounded-full font-bold ${isHigh ? 'bg-success/10 text-success-hover' : 'bg-highlight/10 text-yellow-700'
                                 }`}>
                                 {score.toFixed(1)} {t('card.alignment')}
                               </span>
@@ -568,7 +568,7 @@ export const HistoryPage: React.FC<{ onNavigate: (page: PageView) => void }> = (
                         >
                           {/* Live Badge for Current */}
                           {isCurrent && (
-                            <div className="absolute top-0 right-0 bg-mint text-white text-[10px] font-bold px-3 py-1 rounded-bl-xl uppercase tracking-wider shadow-sm">
+                            <div className="absolute top-0 right-0 bg-success text-white text-[10px] font-bold px-3 py-1 rounded-bl-xl uppercase tracking-wider shadow-sm">
                               {t('versionCard.live')}
                             </div>
                           )}

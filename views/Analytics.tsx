@@ -81,7 +81,7 @@ const Gauge = ({ value, metrics }: { value: number; metrics: AnalyticsMetrics | 
   const percentage = (normalizedValue / 10);
   const strokeDasharray = `${percentage * 251.2} 251.2`;
 
-  const color = normalizedValue >= 9 ? '#2563EB' : (normalizedValue >= 8 ? '#4ADE80' : '#EAB308');
+  const color = normalizedValue >= 9 ? '#2457D6' : (normalizedValue >= 8 ? '#187A5B' : '#A65A12');
 
   return (
     <div className="relative flex flex-col items-center justify-center pt-4 pb-2 w-full">
@@ -460,7 +460,7 @@ export const AnalyticsPage: React.FC<{ onNavigate: (page: PageView) => void }> =
             <p className="text-ink/60 text-lg">{t('subtitle')}</p>
           </div>
           <div className="flex items-center gap-3 bg-white px-4 py-2 rounded-full border border-ink/5 shadow-sm">
-            <div className="w-2 h-2 rounded-full bg-green-500 animate-pulse"></div>
+            <div className="w-2 h-2 rounded-full bg-azure animate-pulse"></div>
             <span className="text-xs font-bold text-ink/40 uppercase tracking-wider">Synthetic analytics</span>
           </div>
         </div>
