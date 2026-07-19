@@ -6,7 +6,7 @@ import {
   CreditCard,
   FileEdit,
   History,
-  LayoutDashboard,
+  Home,
   LogOut,
   Menu,
   Moon,
@@ -34,23 +34,35 @@ interface LayoutProps {
   user: User | null;
 }
 
-const NAV_GROUPS: Array<Array<{ id: NavItem['id']; icon: React.ComponentType<{ size?: number; strokeWidth?: number }> }>> = [
-  [
-    { id: 'dashboard', icon: LayoutDashboard },
-    { id: 'transform', icon: Sparkles },
-    { id: 'editor', icon: FileEdit },
-  ],
-  [
-    { id: 'history', icon: History },
-    { id: 'analytics', icon: BarChart3 },
-    { id: 'memory', icon: Brain },
-    { id: 'personas', icon: Users },
-  ],
-  [
-    { id: 'architecture', icon: Network },
-    { id: 'plans', icon: CreditCard },
-    { id: 'settings', icon: Settings },
-  ],
+const NAV_GROUPS: Array<{
+  label: string;
+  items: Array<{ id: NavItem['id']; icon: React.ComponentType<{ size?: number; strokeWidth?: number; className?: string }> }>;
+}> = [
+  {
+    label: 'Create',
+    items: [
+      { id: 'dashboard', icon: Home },
+      { id: 'transform', icon: Sparkles },
+      { id: 'editor', icon: FileEdit },
+    ],
+  },
+  {
+    label: 'Library',
+    items: [
+      { id: 'history', icon: History },
+      { id: 'memory', icon: Brain },
+      { id: 'personas', icon: Users },
+      { id: 'analytics', icon: BarChart3 },
+    ],
+  },
+  {
+    label: 'System',
+    items: [
+      { id: 'architecture', icon: Network },
+      { id: 'plans', icon: CreditCard },
+      { id: 'settings', icon: Settings },
+    ],
+  },
 ];
 
 export const Layout: React.FC<LayoutProps> = ({
@@ -108,92 +120,89 @@ export const Layout: React.FC<LayoutProps> = ({
   };
 
   const Navigation = ({ mobile = false }: { mobile?: boolean }) => (
-    <nav aria-label="Showcase navigation" className="flex flex-1 flex-col gap-3 overflow-y-auto px-3 py-3">
-      {NAV_GROUPS.map((group, groupIndex) => (
-        <div key={groupIndex} className="space-y-1">
-          {group.map(({ id, icon: Icon }) => {
-            const isActive = activePage === id;
-            return (
-              <button
-                key={id}
-                type="button"
-                aria-current={isActive ? 'page' : undefined}
-                onClick={() => navigate(id)}
-                className={`group flex min-h-10 w-full items-center gap-3 rounded-xl px-3 text-left text-sm font-semibold transition-[background-color,color,transform] duration-200 active:translate-y-px ${
-                  isActive
-                    ? 'bg-white text-gunmetal shadow-[0_8px_24px_rgba(0,0,0,0.16)]'
-                    : 'text-white/62 hover:bg-white/8 hover:text-white'
-                } ${mobile ? 'py-3' : 'py-2'}`}
-              >
-                <Icon size={18} strokeWidth={1.75} />
-                <span>{t(id)}</span>
-                {isActive && <span className="ml-auto text-[10px] font-bold text-azure">OPEN</span>}
-              </button>
-            );
-          })}
+    <nav aria-label="Workspace navigation" className="flex flex-1 flex-col gap-6 overflow-y-auto px-3 py-3">
+      {NAV_GROUPS.map((group) => (
+        <div key={group.label}>
+          <p className="mb-1.5 px-2.5 text-[10.5px] font-bold uppercase tracking-[0.12em] text-ink/35">{group.label}</p>
+          <div className="flex flex-col gap-0.5">
+            {group.items.map(({ id, icon: Icon }) => {
+              const isActive = activePage === id;
+              return (
+                <button
+                  key={id}
+                  type="button"
+                  aria-current={isActive ? 'page' : undefined}
+                  onClick={() => navigate(id)}
+                  className={`flex w-full items-center gap-3 rounded-[9px] px-2.5 text-left text-[13.5px] font-semibold transition-colors ${
+                    isActive
+                      ? 'bg-azure/10 text-azure-hover'
+                      : 'text-ink/65 hover:bg-ink/[0.045] hover:text-ink'
+                  } ${mobile ? 'h-11' : 'h-[38px]'}`}
+                >
+                  <Icon size={17} strokeWidth={1.75} className={isActive ? 'text-azure' : 'text-ink/45'} />
+                  <span>{t(id)}</span>
+                </button>
+              );
+            })}
+          </div>
         </div>
       ))}
     </nav>
   );
 
+  const SidebarBrand = () => (
+    <div className="flex items-center gap-2.5 px-5 pb-4 pt-5">
+      <Image src="/Resonate-Logo.png" alt="" width={26} height={26} className="h-[26px] w-[26px] object-contain" />
+      <span className="text-base font-bold tracking-[-0.03em] text-ink">Resonate</span>
+    </div>
+  );
+
+  const SidebarFooter = () => (
+    <div className="m-3 border-t border-ink/8 pt-3">
+      <div className="flex items-center gap-2.5 rounded-[10px] p-2 transition-colors hover:bg-ink/[0.04]">
+        <div className="flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-full bg-azure/10 text-[13px] font-bold text-azure">
+          {avatarUrl ? <img src={avatarUrl} alt="" className="h-full w-full object-cover" /> : initial}
+        </div>
+        <div className="min-w-0 flex-1">
+          <p className="truncate text-[13px] font-semibold text-ink">{displayName}</p>
+          <p className="truncate text-[11px] text-ink/45">Synthetic session · {tier}</p>
+        </div>
+        <button
+          type="button"
+          onClick={onLogout}
+          aria-label={t('signOut')}
+          className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-ink/35 transition-colors hover:bg-ink/[0.06] hover:text-ink"
+        >
+          <LogOut size={15} strokeWidth={1.75} />
+        </button>
+      </div>
+    </div>
+  );
+
   return (
-    <div className="flex min-h-[100dvh] w-full overflow-hidden bg-paper text-ink">
-      <aside className="hidden h-[100dvh] w-[248px] shrink-0 flex-col bg-gunmetal text-white md:flex">
-        <div className="px-6 pb-5 pt-6">
-          <button type="button" onClick={() => onNavigate('landing')} className="flex items-center gap-3 rounded-lg text-left focus-visible:outline-white">
-            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-white">
-              <Image src="/Resonate-Logo.png" alt="" width={28} height={28} className="h-7 w-7 object-contain" />
-            </span>
-            <span>
-              <span className="block text-[17px] font-bold tracking-[-0.03em]">Resonate</span>
-              <span className="block text-[10px] font-semibold uppercase tracking-[0.14em] text-white/48">Public showcase</span>
-            </span>
-          </button>
-        </div>
-
-        <div className="mx-6 border-t border-white/10" />
+    <div className="flex h-[100dvh] w-full overflow-hidden bg-surface-recessed text-ink">
+      <aside className="hidden h-full w-[236px] shrink-0 flex-col border-r border-ink/8 bg-surface-elevated md:flex">
+        <SidebarBrand />
         <Navigation />
-
-        <div className="m-3 rounded-2xl border border-white/10 bg-white/[0.045] p-3.5">
-          <div className="flex items-center gap-3">
-            <div className="flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-full bg-azure text-sm font-bold text-white">
-              {avatarUrl ? <img src={avatarUrl} alt="" className="h-full w-full object-cover" /> : initial}
-            </div>
-            <div className="min-w-0 flex-1">
-              <p className="truncate text-sm font-semibold text-white">{displayName}</p>
-              <p className="truncate text-[11px] text-white/48">Synthetic session · {tier}</p>
-            </div>
-          </div>
-          <button
-            type="button"
-            onClick={onLogout}
-            className="mt-3 flex min-h-10 w-full items-center justify-center gap-2 rounded-xl border border-white/10 text-xs font-semibold text-white/62 transition-colors hover:border-white/20 hover:bg-white/8 hover:text-white"
-          >
-            <LogOut size={15} strokeWidth={1.75} />
-            {t('signOut')}
-          </button>
-        </div>
+        <SidebarFooter />
       </aside>
 
-      <div className="relative flex h-[100dvh] min-w-0 flex-1 flex-col overflow-hidden bg-paper">
-        <header className="surface-elevated z-20 flex h-[72px] shrink-0 items-center justify-between border-b border-ink/8 px-4 md:px-7">
+      <div className="flex h-full min-w-0 flex-1 flex-col overflow-hidden">
+        <header className="z-20 flex h-[60px] shrink-0 items-center justify-between border-b border-ink/8 bg-surface-elevated/80 px-4 backdrop-blur-md md:px-7">
           <div className="flex min-w-0 items-center gap-3">
             <button
               type="button"
               onClick={() => setIsMobileMenuOpen(true)}
               aria-label="Open navigation"
-              className="flex h-10 w-10 items-center justify-center rounded-xl text-ink/65 hover:bg-ink/5 hover:text-ink md:hidden"
+              className="flex h-9 w-9 items-center justify-center rounded-[10px] text-ink/60 hover:bg-ink/5 hover:text-ink md:hidden"
             >
               <Menu size={20} strokeWidth={1.75} />
             </button>
-            <div className="min-w-0">
-              <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-ink/42">Workspace</p>
-              <h1 className="truncate text-base font-semibold tracking-[-0.02em] text-ink">{t(activePage as Parameters<typeof t>[0])}</h1>
-            </div>
+            <h1 className="truncate text-[15.5px] font-bold tracking-[-0.02em] text-ink">{t(activePage as Parameters<typeof t>[0])}</h1>
           </div>
 
           <div className="flex items-center gap-2">
-            <div className="hidden items-center gap-2 rounded-lg bg-azure/7 px-2.5 py-1.5 text-[11px] font-semibold text-azure sm:flex">
+            <div className="hidden items-center gap-1.5 rounded-lg bg-azure/[0.07] px-2.5 py-1.5 text-[11px] font-semibold text-azure sm:flex">
               <Activity size={14} strokeWidth={1.75} />
               Deterministic demo
             </div>
@@ -201,59 +210,48 @@ export const Layout: React.FC<LayoutProps> = ({
               type="button"
               onClick={toggleTheme}
               aria-label={isDarkMode ? 'Use light theme' : 'Use dark theme'}
-              className="flex h-10 w-10 items-center justify-center rounded-xl border border-ink/10 text-ink/62 transition-colors hover:border-ink/20 hover:bg-ink/5 hover:text-ink"
+              className="flex h-9 w-9 items-center justify-center rounded-[10px] text-ink/55 transition-colors hover:bg-ink/5 hover:text-ink"
             >
-              {isDarkMode ? <Sun size={18} strokeWidth={1.75} /> : <Moon size={18} strokeWidth={1.75} />}
+              {isDarkMode ? <Sun size={17} strokeWidth={1.75} /> : <Moon size={17} strokeWidth={1.75} />}
             </button>
-            <div className="hidden h-8 w-px bg-ink/10 sm:block" />
-            <div className="hidden items-center gap-3 sm:flex">
-              {isLoadingProfile ? (
-                <div className="skeleton h-9 w-28 rounded-xl" />
-              ) : (
-                <>
-                  <div className="text-right">
-                    <p className="text-sm font-semibold text-ink">{displayName}</p>
-                    <p className="text-[10px] font-semibold uppercase tracking-[0.12em] text-ink/42">Synthetic profile</p>
-                  </div>
-                  <div className="flex h-9 w-9 items-center justify-center overflow-hidden rounded-full border border-ink/10 bg-azure/10 text-sm font-bold text-azure">
-                    {avatarUrl ? <img src={avatarUrl} alt="" className="h-full w-full object-cover" /> : initial}
-                  </div>
-                </>
-              )}
+            <button
+              type="button"
+              onClick={() => onNavigate('settings')}
+              aria-label={t('settings')}
+              className="flex h-9 w-9 items-center justify-center rounded-[10px] text-ink/55 transition-colors hover:bg-ink/5 hover:text-ink"
+            >
+              <Settings size={17} strokeWidth={1.75} />
+            </button>
+            <div className="ml-1 hidden h-8 w-px bg-ink/10 sm:block" />
+            <div className="ml-1 flex h-8 w-8 items-center justify-center overflow-hidden rounded-full border border-ink/10 bg-azure/10 text-[13px] font-bold text-azure">
+              {avatarUrl ? <img src={avatarUrl} alt="" className="h-full w-full object-cover" /> : initial}
             </div>
           </div>
         </header>
 
         {isMobileMenuOpen && (
-          <div className="absolute inset-0 z-40 bg-gunmetal/55 backdrop-blur-sm md:hidden" onClick={() => setIsMobileMenuOpen(false)}>
+          <div className="absolute inset-0 z-40 bg-gunmetal/45 backdrop-blur-sm md:hidden" onClick={() => setIsMobileMenuOpen(false)}>
             <aside
-              className="flex h-full w-[min(88vw,320px)] flex-col bg-gunmetal text-white shadow-2xl"
+              className="flex h-full w-[min(86vw,300px)] flex-col bg-surface-elevated shadow-2xl"
               onClick={(event) => event.stopPropagation()}
             >
-              <div className="flex h-[72px] items-center justify-between border-b border-white/10 px-5">
-                <div className="flex items-center gap-3">
-                  <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-white">
-                    <Image src="/Resonate-Logo.png" alt="" width={25} height={25} className="h-6 w-6 object-contain" />
-                  </span>
-                  <span className="font-bold tracking-[-0.03em]">Resonate</span>
+              <div className="flex items-center justify-between px-4 py-4">
+                <div className="flex items-center gap-2.5">
+                  <Image src="/Resonate-Logo.png" alt="" width={25} height={25} className="h-6 w-6 object-contain" />
+                  <span className="font-bold tracking-[-0.03em] text-ink">Resonate</span>
                 </div>
-                <button type="button" onClick={() => setIsMobileMenuOpen(false)} aria-label="Close navigation" className="flex h-10 w-10 items-center justify-center rounded-xl text-white/65 hover:bg-white/10 hover:text-white">
+                <button type="button" onClick={() => setIsMobileMenuOpen(false)} aria-label="Close navigation" className="flex h-9 w-9 items-center justify-center rounded-[10px] text-ink/55 hover:bg-ink/5 hover:text-ink">
                   <X size={20} strokeWidth={1.75} />
                 </button>
               </div>
               <Navigation mobile />
-              <div className="border-t border-white/10 p-4">
-                <button type="button" onClick={onLogout} className="flex min-h-11 w-full items-center justify-center gap-2 rounded-xl border border-white/10 text-sm font-semibold text-white/70 hover:bg-white/8 hover:text-white">
-                  <LogOut size={17} strokeWidth={1.75} />
-                  {t('signOut')}
-                </button>
-              </div>
+              <SidebarFooter />
             </aside>
           </div>
         )}
 
-        <main className="flex-1 overflow-y-auto px-4 py-5 md:px-7 md:py-7 lg:px-9 lg:py-8">
-          <div className="route-enter mx-auto w-full max-w-[1440px]">{children}</div>
+        <main className="flex-1 overflow-y-auto px-4 py-6 md:px-9 md:py-9">
+          <div className="route-enter mx-auto w-full max-w-[1160px]">{children}</div>
         </main>
       </div>
     </div>
